@@ -70,7 +70,7 @@ The TM1637 uses a two-wire protocol that looks like I2C but has no device addres
 ## Requirements
 
 - ESP-IDF, with the `driver` component. Nothing else.
-- <!-- ADD: the ESP32 chip(s) you have tested it on -->
+- ESP32 / ESP32-C3 / ESP32-S3
 
 ## Credits
 
